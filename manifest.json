@@ -1,0 +1,9 @@
+{
+	"id": "obsidian-todo-mover",
+	"name": "Todo Mover",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Move completed tasks from __TODO.md to __DONE.md with category prefixes and date organization",
+	"author": "Junho Cho",
+	"isDesktopOnly": false
+}
